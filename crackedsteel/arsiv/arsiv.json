@@ -1,0 +1,25 @@
+[
+ {
+  "id": "v001",
+  "tur": "video",
+  "video": "001-mars-climate-orbiter.mp4",
+  "muzik": "arsiv/001-muzik.m4a",
+  "metin": "arsiv/001-metin.txt",
+  "kapak": "001-thumbnail-2.jpg",
+  "baslik": "How One Wrong Word Destroyed a Mars Spacecraft"
+ },
+ {
+  "id": "v001s1",
+  "tur": "shorts",
+  "ana": "v001",
+  "video": "001-short1.mp4",
+  "baslik": "Same Number, Wrong Unit: Goodbye Spacecraft #Shorts"
+ },
+ {
+  "id": "v001s2",
+  "tur": "shorts",
+  "ana": "v001",
+  "video": "001-short2-v2.mp4",
+  "baslik": "How Low Can It Go? The Mars Mission That Never Came Back #Shorts"
+ }
+]
